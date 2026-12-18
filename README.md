@@ -1,5 +1,5 @@
 # Ex08 CAMU Schedule using Bootstrap
-## Date:
+## Date:18-12-2026
 
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
@@ -31,9 +31,132 @@ Add a header/footer displaying copyright information.
 Publish the website in the LocalHost.
 
 ## PROGRAM :
+slot1.html
+```
+<html>
+    <head>
+        <title>SLOT TIMETABLE</title>
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    </head>
+    <body>
+        <caption><h1> yogesh M-(26010711)</h1></caption>
+        <table class="table table-bordered">
+            <tr class="bg-primary">
+                <th>DAY/TIME</th>
+                <th>MONDAY</th>
+                <th>TUESDAY</th>
+                <th>WEDNESDAY</th>
+                <th>THRUSDAY</th>
+                <th>FRIDAY</th>
+                <th>SATURDAY</th>
+            </tr>
+            <tr class="bg-warning">
+                <th >8:00AM-9:30AM</th>
+                <td >COMPUTER ARCHITECTURE</td>
+                <td>CDS</td>
+                <td >DIGITAL</td>
+                <td >PYTHON</td>
+                <td >COMPUTER ARCHITECTURE</td>
+                <td >PYTHON</td>
+            </tr>
+            <tr class="bg-info">
+                <th >9:45AM-11:15AM</th>
+                <td >PYTHON</td>
+                <td >WEB</td>
+                <td >FREE SLOT</td>
+                <td>MATHS</td>
+                <td >WEB</td>
+                <td >COMMUNICATIVE ENGLISH</td>
+            </tr>
+            <tr class="bg-warning">
+                <th >11:30AM-12:15PM</th>
+                <td >FREE SLOT</td>
+                <td >FREE SLOT</td>
+                <td >MENTOR MEET</td>
+                <td >FREE SLOT</td>
+                <td >MENTOR MEET</td>
+                <td >MENTOR MEET</td>
+            </tr>
+            <tr class="bg-info">
+                <th >12:15PM-1:00PM</th>
+                <td >MENTOR MEET</td>
+                <td >MENTOR MEET</td>
+                <td >FREE SLOT</td>
+                <td >FREE SLOT</td>
+                <td >FREE SLOT</td>
+                <td >FREE SLOT</td>
+            </tr>
+            <tr class="bg-warning">
+                <th >1:15PM-2:45PM</th>
+                <td >WEB</td>
+                <td >DIGITAL</td>
+                <td >FREE SLOT</td>
+                <td >COMMUNICATIVE ENGLISH</td>
+                <td >FREE SLOT</td>
+                <td >MATHS</td>
+            </tr>
+            <tr class="bg-info">
+                <th >3:00PM-4:30PM</th>
+                <td >FREE SLOT</td>
+                <td >FREE SLOT</Slot></td>
+                <td >FREE SLOT</td>
+                <td>FREE SLOT</td>
+                <td>FREE SLOT</td>
+                <td>FREE SLOT</td>
+            </tr>
+        </table>
+        <br>
+        <table class="table table-bordered">
+            <tr class="bg-primary">
+                <th>S.NO</th>
+                <th>SUBJECT CODE</th>
+                <th>SUBJECT NAME</th>
+            </tr>
+            <tr class="bg-danger">
+                <td>1</td>
+                <td>19AI301</td>
+                <td>PYTHON PROGRAMMING</td>
+            </tr>
+            <tr class="bg-success">
+                <td>2</td>
+                <td>19AI414</td>
+                <td>FUNDAMENTALS OF WEB APPLICATION DEVELOPMENT</td>
+            </tr>
+            <tr class="bg-danger">
+                <td>3</td>
+                <td>19MA211</td>
+                <td>MATHS </td>
+            </tr>
+            <tr class="bg-success">
+                <td>4</td>
+                <td>19EN101</td>
+                <td>COMMUNICATIVE ENGLISH</td>
+            </tr>
+            <tr class="bg-danger"> 
+                <td>5</td>
+                <td>19EE404</td>
+                <td>DIGITAL ELECTRONICS</td>
+            </tr>
+            <tr class="bg-success">
+                <td>6</td>
+                <td>19EY708</td>
+                <td>CARRER DEVELOPMENT SKILLS</td>
+            </tr>
+            <tr class="bg-danger">
+                <td>7</td>
+                <td>19CS305</td>
+                <td>COMPUTER ARCHITECTURE</td>
+            </tr>
+        </table>
+    </body>
+</html>
+```
 
 
 ## OUTPUT:
+![alt text](image.png)
 
 
 ## RESULT:
